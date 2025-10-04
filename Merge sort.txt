@@ -1,0 +1,8 @@
+Merge sort
+Assume the list is [2,6,5,4,8,9,1]
+Split the list into two equal parts, one containing [2,6,5,4] and one containing [8,9,1]
+Do this continuously until each number has been individually seperated from eachother, this is the divide stage
+
+Now in the conquer stage, to sort the numbers, we look at the number to the immediate right/left of the current number (the one that was in the last 'split' stage) and choose which number is smaller than the other and rearrange each number pair (*If you are doing in descending order, start with the bigger number first and then the smallest number*)
+Now we look at the first two number pairs [2,6] and [5,4]. 2 is compared with 4 and as 2 is smaller than 4, it goes infront of 4 and this continues. Then if we compare the [8,9] number pair and 1 left over. Follow the same way as before to get [1,8,9]
+Then look at the final 2 number sets and order them until you have a sorted list
